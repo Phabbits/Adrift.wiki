@@ -7,5 +7,8 @@ Collaboration occurs on GitHub. Here's how you can help:
 4. If you're new to programming, start with the issues labeled good-first-issue
 5. To begin contributing, download the github desktop app [here](https://desktop.github.com/)
 6. Clone the Macaga project: File>Clone Repositiory>Enter the URL of the repository page
-7. Update your branch from the default branch: Branch>Update from default branch
-8.
+7. Create a branch as your name
+8. Hit publish branch
+9. Hit open this repository in explorer in the middle of the app
+10. Open the project in Gamemaker studio 1.4
+11.
