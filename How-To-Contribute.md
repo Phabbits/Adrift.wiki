@@ -6,6 +6,6 @@ Collaboration occurs on GitHub. Here's how you can help:
 3. Great! Now you're a collaborator on the project! Now you can start looking for issues to help with
 4. If you're new to programming, start with the issues labeled good-first-issue
 5. To begin contributing, download the github desktop app [here](https://desktop.github.com/)
-6. Clone the Macaga project: File>Clone Repositiory>Macaga
-6. Update your branch from the default branch: Branch>Update from default branch
-7. 
+6. Clone the Macaga project: File>Clone Repositiory>Enter the URL of the repository page
+7. Update your branch from the default branch: Branch>Update from default branch
+8.
